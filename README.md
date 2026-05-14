@@ -1,21 +1,30 @@
-<p align="center">
-  <img src="images/playwright-logo.png" alt="Playwright Logo" width="150"/>
-</p>
-
-<h1 align="center">Playwright4Noobs</h1>
+<!-- Logo 4noobs -->
 
 <p align="center">
-  <strong>Aprenda automação de testes web com Playwright do zero!</strong>
+  <a href="https://github.com/he4rt/4noobs" target="_blank">
+    <img src=".github/header_4noobs.svg">
+  </a>
 </p>
+
+<!-- Title -->
 
 <p align="center">
-  <a href="#sobre-o-projeto">Sobre</a> •
-  <a href="#roadmap">Roadmap</a> •
-  <a href="#como-contribuir">Contribuir</a> •
-  <a href="#autor">Autor</a>
+  <h2 align="center">Playwright4Noobs</h2>
+
+  <h1 align="center"><img src="images/playwright-logo.png" alt="Playwright Logo" width="120"></h1>
+
+  <p align="center">
+    <br />
+    <a href="#ROADMAP"><strong>Explore a documentação »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/joaopedro17/playwright4noobs/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/joaopedro17/playwright4noobs/issues">Request Feature</a>
+  </p>
 </p>
 
----
+<!-- ABOUT THE PROJECT -->
 
 ## Sobre o Projeto
 
@@ -23,78 +32,57 @@ O **Playwright4Noobs** é um guia introdutório para quem quer aprender automaç
 
 Ideal para quem quer criar testes E2E confiáveis, testar múltiplos navegadores e integrar com pipelines de CI/CD.
 
-### Pré-requisitos
-
-- Conhecimento básico de JavaScript ou TypeScript
-- Node.js 18+ instalado
-- Vontade de escrever testes de qualidade!
-
----
+<!-- ROADMAP OF PROJECT -->
 
 ## ROADMAP
 
-### Módulo 1 - Introdução
+- [Módulo 1 - Introdução](1-Introducao/)
+  - [Boas-vindas](1-Introducao/1-Boas-vindas.md)
+  - [Comunicação](1-Introducao/2-Comunicacao.md)
+- [Módulo 2 - Ambiente](2-Ambiente/)
+  - [macOS](2-Ambiente/1-Ambiente-macos.md)
+  - [Windows](2-Ambiente/2-Ambiente-windows.md)
+  - [Linux](2-Ambiente/3-Ambiente-linux.md)
+  - [Estrutura do Projeto](2-Ambiente/4-Estrutura-do-projeto.md)
+  - [Dicas Gerais](2-Ambiente/5-Dicas-gerais.md)
+- [Módulo 3 - Básico](3-Basico/)
+  - [Seletores](3-Basico/1-Seletores.md)
+  - [Comandos Básicos](3-Basico/2-Comandos-basicos.md)
+  - [Assertions](3-Basico/3-Assertions.md)
+  - [Primeiro Teste](3-Basico/4-Primeiro-teste.md)
+- [Módulo 4 - Intermediário](4-Intermediario/)
+  - [Fixtures](4-Intermediario/1-Fixtures.md)
+  - [Page Object Model](4-Intermediario/2-Page-object.md)
+  - [Network](4-Intermediario/3-Network.md)
+  - [Autenticação](4-Intermediario/4-Autenticacao.md)
+  - [Testes de API](4-Intermediario/5-Testes-de-API.md)
+- [Módulo 5 - Avançado](5-Avancado/)
+  - [Testes Visuais](5-Avancado/1-Testes-visuais.md)
+  - [Testes Paralelos](5-Avancado/2-Testes-paralelos.md)
+  - [CI/CD](5-Avancado/3-CI-CD.md)
+  - [Tracing e Debug](5-Avancado/4-Tracing-e-debug.md)
 
-| Aula | Descrição |
-|------|-----------|
-| [Boas-vindas](1-Introducao/1-Boas-vindas.md) | O que é Playwright e suas vantagens |
-| [Comunicação](1-Introducao/2-Comunicacao.md) | Canais de comunicação e recursos |
-
-### Módulo 2 - Ambiente
-
-| Aula | Descrição |
-|------|-----------|
-| [macOS](2-Ambiente/1-Ambiente-macos.md) | Instalação e configuração no macOS |
-| [Windows](2-Ambiente/2-Ambiente-windows.md) | Instalação e configuração no Windows |
-| [Linux](2-Ambiente/3-Ambiente-linux.md) | Instalação e configuração no Linux |
-| [Estrutura do Projeto](2-Ambiente/4-Estrutura-do-projeto.md) | playwright.config.ts e organização |
-| [Dicas Gerais](2-Ambiente/5-Dicas-gerais.md) | Codegen, VS Code extension e mais |
-
-### Módulo 3 - Básico
-
-| Aula | Descrição |
-|------|-----------|
-| [Seletores](3-Basico/1-Seletores.md) | Locators modernos do Playwright |
-| [Comandos Básicos](3-Basico/2-Comandos-basicos.md) | Navegação, cliques, inputs e mais |
-| [Assertions](3-Basico/3-Assertions.md) | expect() e asserções automáticas |
-| [Primeiro Teste](3-Basico/4-Primeiro-teste.md) | Criando e executando seu primeiro teste |
-
-### Módulo 4 - Intermediário
-
-| Aula | Descrição |
-|------|-----------|
-| [Fixtures](4-Intermediario/1-Fixtures.md) | Fixtures built-in e customizadas |
-| [Page Object Model](4-Intermediario/2-Page-object.md) | Padrão POM com Playwright |
-| [Network](4-Intermediario/3-Network.md) | Interceptação e mock de requisições |
-| [Autenticação](4-Intermediario/4-Autenticacao.md) | Reaproveitando sessões autenticadas |
-| [Testes de API](4-Intermediario/5-Testes-de-API.md) | APIRequestContext para testes de API |
-
-### Módulo 5 - Avançado
-
-| Aula | Descrição |
-|------|-----------|
-| [Testes Visuais](5-Avancado/1-Testes-visuais.md) | Screenshots e comparação visual |
-| [Testes Paralelos](5-Avancado/2-Testes-paralelos.md) | Paralelismo e sharding |
-| [CI/CD](5-Avancado/3-CI-CD.md) | Integração com GitHub Actions |
-| [Tracing e Debug](5-Avancado/4-Tracing-e-debug.md) | Trace viewer, inspector e debugging |
-
----
+<!-- CONTRIBUTING -->
 
 ## Como Contribuir
 
-Contribuições são muito bem-vindas! Veja o [CONTRIBUTING.md](CONTRIBUTING.md) para detalhes sobre como participar.
+Contribuições fazem com que a comunidade open source seja um lugar incrível para aprender, inspirar e criar. Todas contribuições
+são **extremamente apreciadas**
 
----
-
-## Autor
+1. Realize um Fork do projeto
+2. Crie um branch com a nova feature (`git checkout -b feature/featureBraba`)
+3. Realize o Commit (`git commit -m 'Adicionado conteudo brabo'`)
+4. Realize o Push no Branch (`git push origin feature/featureBraba`)
+5. Abra um Pull Request
 
 ## Autores
 
-| [<img src="https://github.com/joaopedro17.png?size=115" width=115><br><sub>@joaopedro17</sub>](https://github.com/joaopedro17) |
-| :---: |
+- **João Pedro** - _QA Engineer_ - [@joaopedro17](https://github.com/joaopedro17)
 
 ---
 
 <p align="center">
-  Feito com 💜 para a comunidade He4rt Developers
+  <a href="https://github.com/he4rt/4noobs" target="_blank">
+    <img src="https://raw.githubusercontent.com/he4rt/4noobs/master/.github/footer_4noobs.svg" width="380">
+  </a>
 </p>
